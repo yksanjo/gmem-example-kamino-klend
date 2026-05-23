@@ -1,0 +1,18 @@
+{
+  "name": "gmem-example-kamino-klend",
+  "version": "0.1.0",
+  "description": "Worked example: gmem project memory built from Kamino klend (lending program).",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build-memory.mjs",
+    "recall": "node recall.mjs"
+  },
+  "dependencies": {
+    "@yksanjo/gmem": "^1.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

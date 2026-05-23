@@ -1,0 +1,16 @@
+[features]
+seeds = false
+skip-lint = false
+
+# Kamino klend mainnet program ID.
+# Source: Kamino-Finance/klend/Anchor.toml `[programs.localnet]` matches the
+# on-chain mainnet deployment. Confirmed in klend-sdk config.
+[programs.mainnet]
+klend = "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD"
+
+[programs.devnet]
+klend = "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD"
+
+[provider]
+cluster = "mainnet"
+wallet = "~/.config/solana/id.json"
