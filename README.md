@@ -1,3 +1,5 @@
+> **Moved:** this now lives in [gmem](https://github.com/yksanjo/gmem) as [`real-world/kamino-klend/`](https://github.com/yksanjo/gmem/tree/main/real-world/kamino-klend). History is kept there. This repo is archived.
+
 # gmem example — Kamino klend
 
 What [gmem](https://github.com/yksanjo/gmem) project memory looks like when
